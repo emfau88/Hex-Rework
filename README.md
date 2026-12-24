@@ -15,8 +15,21 @@ nicht mehr, es zählt die Form der Front.
 ### Testversion: Rundenmodus
 
 [▶ Rundenmodus ausprobieren](https://emfau88.github.io/Hex-Rework/runden/) · Probe, in der man Zug um Zug spielt
-statt in Echtzeit: das Duell mit 3 Befehlen pro Zug. Unfertig; der Spielstand wird getrennt gespeichert. Plan und
-Messwerte: [docs/RUNDEN-PLAN.md im Zweig runden](https://github.com/emfau88/Hex-Rework/blob/runden/docs/RUNDEN-PLAN.md)
+statt in Echtzeit, mit 3 Befehlen pro Zug. Unfertig; der Spielstand wird getrennt gespeichert.
+
+- **Neue Kampagne „Die Krone ist weg“ (im Bau):** steht im Menü ganz oben. Bisher drei Missionen: „Erste Krone“,
+  „Im Trollwald“ (gegen einen Trollstamm) und „Wegzoll“ (einen Pass nehmen, mit Ritter Kunibert). Jede Mission
+  lässt sich direkt wählen, ohne die davor zu spielen.
+- **Direkt zu einer Mission:**
+  [Erste Krone](https://emfau88.github.io/Hex-Rework/runden/?probe=erstekrone) ·
+  [Im Trollwald](https://emfau88.github.io/Hex-Rework/runden/?probe=trollwald) ·
+  [Wegzoll](https://emfau88.github.io/Hex-Rework/runden/?probe=wegzoll)
+- **Figurenschau** mit Troll, Ritter und Steinriese zum Ausprobieren:
+  [runden/?schau](https://emfau88.github.io/Hex-Rework/runden/?schau)
+- Darunter im Menü: die alte Kampagne und freie Gefechte, nur zum Anspielen.
+- **Plan zum Abhaken:**
+  [docs/UMSETZUNG-RUNDEN.md im Zweig runden](https://github.com/emfau88/Hex-Rework/blob/runden/docs/UMSETZUNG-RUNDEN.md) ·
+  Regeln und Messwerte: [docs/RUNDEN-PLAN.md](https://github.com/emfau88/Hex-Rework/blob/runden/docs/RUNDEN-PLAN.md)
 
 ## Lokal starten
 
